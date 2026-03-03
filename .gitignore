@@ -1,10 +1,76 @@
+# ----------------------------
 # Terraform
-.terraform/
-*.tfstate
-*.tfstate.*
-crash.log
-.terraform.lock.hcl
+# ----------------------------
+.terraform/                    # Terraform local directory with providers
+*.tfstate                       # Terraform state files
+*.tfstate.backup                # Backup state files
+crash.log                       # Terraform crash logs
+override.tf                     # Local overrides
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
 
-# OS
+# ----------------------------
+# OS & Editor files
+# ----------------------------
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
+*.log
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------
+# Secrets (optional but recommended)
+# ----------------------------
+*.tfvars                      # Variables files with secrets
+*.key
+*.pem
+
+# ----------------------------
+# Ignore everything outside your repo folder
+# ----------------------------
+# This is important if you ever initialized Git in a parent folder
+# Keep Git only tracking your project files
+# ----------------------------
+# Terraform
+# ----------------------------
+.terraform/                    # Terraform local directory with providers
+*.tfstate                       # Terraform state files
+*.tfstate.backup                # Backup state files
+crash.log                       # Terraform crash logs
+override.tf                     # Local overrides
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# ----------------------------
+# OS & Editor files
+# ----------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.log
+.vscode/
+.idea/
+*.iml
+
+# ----------------------------
+# Secrets (optional but recommended)
+# ----------------------------
+*.tfvars                      # Variables files with secrets
+*.key
+*.pem
+
+# ----------------------------
+# Ignore everything outside your repo folder
+# ----------------------------
+# This is important if you ever initialized Git in a parent folder
+# Keep Git only tracking your project files
